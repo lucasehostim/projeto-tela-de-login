@@ -109,10 +109,11 @@ div#entrar {
 
 @media screen and (max-width: 600px) {
     main {
-        width: 375px;
+        margin-top: 7.5vw;
+        width: 350px;
     }
 
     input {
-        width: 47.5%;
+        width: 50%;
     }
 }
