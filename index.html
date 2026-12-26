@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entre ou crie sua conta</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+</head>
+<body>
+    <main>
+        <div id="criar">
+            <h1>Seja bem-vindo(a)</h1>
+            <h2>Crie sua conta</h2>
+            <form action="#" method="post" autocomplete="on">
+                <input type="text" name="nome" id="inome" required placeholder="nome">
+                <input type="email" name="email" id="iemail" required placeholder="e-mail">
+                <input type="password" name="senha" id="isenha" required placeholder="senha">
+                <input type="submit" value="Criar" id="enviar">
+            </form>
+            <p>ou conecte-se com</p>
+            <i class="fa-brands fa-google"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-github"></i>
+            <i class="fa-brands fa-linkedin"></i>
+            <p id="muda" onclick="mudadiv()">Já tem uma conta?</p>
+        </div>
+        <div id="entrar">
+            <h1>Olá, Amigo!(a)</h1>
+            <h2>Entre em sua conta</h2>
+            <form action="#" method="post" autocomplete="on">
+                <input type="text" name="nome" id="inome" required placeholder="nome">
+                <input type="email" name="email" id="iemail" required placeholder="e-mail">
+                <input type="password" name="senha" id="isenha" required placeholder="senha">
+                <a href="#">esqueceu a senha?</a>
+                <input type="submit" value="Entrar" id="enviar">
+            </form>
+            <p>ou conecte-se com</p>
+            <i class="fa-brands fa-google"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-github"></i>
+            <i class="fa-brands fa-linkedin"></i>
+            <p id="muda" onclick="mudadiv()">É novo por aqui?</p>
+        </div>
+    </main>
+    <script>
+        function mudadiv() {
+            if (criar.style.display == 'none'){
+                entrar.style.display = 'none'
+                criar.style.display = 'block'
+            }
+            else{
+                criar.style.display = 'none'
+                entrar.style.display = 'block'
+            }
+        }
+    </script>
+</body>
+</html>

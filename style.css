@@ -1,0 +1,94 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+:root {
+    --cor1: #9AC1D6;
+    --cor2: #218DA3;
+    --cor3: #2D6570;
+    --cor4: #25393D;
+    --cor5: #293133;
+
+    --fonte: 'Montserrat', sans-serif
+}
+
+body {
+    background-color: var(--cor1);
+}
+
+main {
+    max-width: 500px;
+    min-height: 650px;
+    background-color: white;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 12.5vh;
+    box-shadow: 1px 1px 7px rgba(0, 0, 0, 0.219);
+    padding: 10px;
+    font-family: var(--fonte);
+    text-align: center;
+}
+
+main > a {
+    font-size: 15px;
+}
+
+main p {
+    margin: 15px;
+    font-size: 1.1em;
+}
+
+main i {
+    padding: 11px;
+    margin: 4px;
+    border: 1px solid rgba(0, 0, 0, 0.507);
+    border-radius: 7.5px;
+}
+
+div {
+    margin: 15px auto 5px;
+}
+
+h1 {
+    padding: 10px;
+    font-size: 2em;
+    text-align: center;
+    color: var(--cor1);
+    margin-bottom: 17.5px;
+}
+
+input {
+    display: block;
+    margin: 30px auto 20px;
+    padding: 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(224, 224, 224);
+    font-size: 14px;
+}
+
+#enviar {
+    margin: 15px auto 5px;
+    background-color: #9ac1d6b2;
+    padding: 12.5px;
+    width: 10vh;
+    font-size: 1em;
+}
+
+#muda {
+    padding-top: 5px;
+    color: var(--cor4);
+}
+
+#muda:hover {
+    cursor: pointer;
+}
+
+div#entrar {
+    display: none;
+}
