@@ -22,10 +22,10 @@
                 <input type="submit" value="Criar" id="enviar">
             </form>
             <p>ou conecte-se com</p>
-            <i class="fa-brands fa-google"></i>
-            <i class="fa-brands fa-facebook"></i>
-            <i class="fa-brands fa-github"></i>
-            <i class="fa-brands fa-linkedin"></i>
+            <i class="fa-brands fa-google" onclick="alerta()"></i>
+            <i class="fa-brands fa-facebook" onclick="alerta()"></i>
+            <i class="fa-brands fa-github" onclick="alerta()"></i>
+            <i class="fa-brands fa-linkedin" onclick="alerta()"></i>
             <div class="bloco">
                 <p id="muda" onclick="mudadiv()">Já tem uma conta?</p>
             </div>
@@ -60,6 +60,10 @@
                 criar.style.display = 'none'
                 entrar.style.display = 'block'
             }
+        }
+
+        function alerta() {
+            window.alert('Essa função ainda não foi definida')
         }
     </script>
 </body>
